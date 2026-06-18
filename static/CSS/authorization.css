@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Artemon';
+    src: url('../Artemon.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: #3E324C;
+    background-image: url('../images/authorization.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+}
+
+.auth-card {
+    width: 480px;
+    border: 8px solid #000000;
+    background-color: #D1A101;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.auth-header {
+    background-color: #DCDCD8;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 8px solid #000000;
+}
+
+.auth-header h2 {
+    font-family: 'Artemon', sans-serif;
+    font-size: 48px;
+    color: #000000;
+    letter-spacing: 2px;
+}
+
+.auth-form {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-group label {
+    color: #000000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    padding: 10px 15px;
+    font-size: 20px;
+    outline: none;
+}
+
+.auth-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.btn {
+    width: 140px;
+    height: 50px;
+    background-color: #DCDCD8;
+    border: 3px solid #000000;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: #000000;
+    outline: none;
+    transition: transform 0.1s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+.error-msg {
+    color: #812429;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 18px;
+    margin-top: 5px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    body {
+        background-image: url('../images/bg_authorization_mob.png'); 
+    }
+    
+    .auth-card {
+        width: 100%;
+        max-width: 320px;
+        border-width: 4px;
+    }
+
+    .auth-header {
+        padding: 10px;
+        border-bottom-width: 4px;
+    }
+
+    .auth-header h2 {
+        font-size: 32px;
+    }
+
+    .auth-form {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .input-group label {
+        font-size: 18px;
+    }
+
+    .input-group input {
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .auth-buttons {
+        gap: 15px;
+    }
+
+    .btn {
+        width: 110px;
+        height: 40px;
+        font-size: 14px;
+        border-radius: 10px;
+        border-width: 2px;
+    }
+}

@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Руководство по тюнингу">
+    <meta name="keywords" content="Автомобили, Автоспорт, Тюнинг">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Захаренков Виктор">
+    <title>TUNING-MASTER | Галерея</title>
+    <link rel="stylesheet" href="{% static 'CSS/style_galary.css' %}">
+</head>
+<body>
+    <main class="gallery-main">
+        
+        <div class="gallery-nav prev-btn"></div>
+        <div class="gallery-nav next-btn"></div>
+
+        <div class="main-car">
+            <a href="tuning.html">
+                <img class="Os" src="{% static 'images/BMW.png' %}" alt="BMW E36">
+            </a>
+        </div>
+        <div class="Sl">
+            <div class="A1">
+                <div class="car-info">
+                    <p class="text">BMW E36</p>
+                    <img src="{% static 'images/BMW_logo.png' %}" alt="Логотип БМВ" class="brand-logo">
+                </div>
+                <a href="index.html">
+                    <img src="{% static 'images/Otmena.png' %}" alt="Отмена" class="close-icon">
+                </a>
+            </div>
+            <img class="next-car" src="{% static 'images/Nissan_Ob.jpg' %}" alt="Nissan">
+        </div>
+    </main>
+    <script src="{% static 'JS/JS_galary.js' %}"></script>
+</body>
+</html>

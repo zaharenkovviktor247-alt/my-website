@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNING-MASTER | Регистрация</title>
+    <link rel="stylesheet" href="{% static 'CSS/registration.css' %}">
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Регистрация</h2>
+            </div>
+           <form class="auth-form" id="reg-form" action="index.html" method="POST">
+            {% csrf_token %}
+    <div class="input-group">
+        <label for="reg-login">Логин</label>
+        <input type="text" id="reg-login" required autocomplete="off">
+        <span class="error-msg" id="err-reg-login"></span>
+    </div>
+    <div class="input-group">
+        <label for="reg-password">Пароль</label>
+        <input type="password" id="reg-password" required autocomplete="off">
+        <span class="error-msg" id="err-reg-password"></span>
+    </div>
+
+    <p class="toggle-auth">Уже есть аккаунт? <a href="authorization.html">Войти</a></p>
+
+    <div class="auth-buttons">
+        <a href="index.html" class="btn btn-back">Назад</a>
+        <button type="submit" class="btn btn-submit">Отправить</button>
+    </div>
+</form>
+    
+    <script src="JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNING-MASTER | Выбор тюнинга</title>
+    <link rel="stylesheet" href="{% static 'CSS/style_tuning.css' %}">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header-left">
+                <div class="logo-circle">
+                    <img src="{% static 'images/logo.png' %}" alt="TuningMaster Logo">
+                </div>
+                <div class="breadcrumbs">
+                    <a href="index.html">Главная</a>
+                    <a href="galary.html">BMW E36</a>
+                    <span>Тюнинг</span>
+                </div>
+            </div>
+
+            <div class="header-banner">
+                <h1>BMW E36</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="tuning-grid">
+
+                <a href="guide.html" class="tuning-card engine-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-black">Двигатель</span>
+                </a>
+
+                <a href="#" class="tuning-card suspension-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-red">Подвеска</span>
+                </a>
+
+                <a href="#" class="tuning-card brakes-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-white">Тормозная система</span>
+                </a>
+
+                <a href="#" class="tuning-card exhaust-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-t">Выхлопная система</span>
+                </a>
+
+                <a href="#" class="tuning-card exterior-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-d">Экстерьер</span>
+                </a>
+
+                <a href="#" class="tuning-card interior-card">
+                    <div class="card-img"></div>
+                    <span class="card-text text-orange">Интерьер</span>
+                </a>
+
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-author">
+                Работа выполнена<br>
+                Захаренковым Виктором<br>
+                Андреевичем
+            </div>
+            <div class="footer-socials">
+                <a href="https://vk.com/id837703696"><img class="Soc" src="{% static 'images/WK.png' %}" alt="WK"></a>
+			    <a href="http://t.me/Vik_Tor46"><img class="Soc" src="{% static 'images/TG.png' %}" alt="TG"></a>
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+</html>

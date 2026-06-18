@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Artemon';
+    src: url('Artemon.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: #3E324C;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    padding: 20px 40px;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+}
+
+.logo-circle {
+    width: 120px;
+    height: 120px;
+    background-color: #f1f1f1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.breadcrumbs {
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.breadcrumbs a::after {
+    content: " >";
+    color: #ffffff;
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+.header-banner {
+    flex-grow: 1;
+    background-color: #6E718F;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.header-banner h1 {
+    font-family: 'Artemon', sans-serif;
+    font-size: 64px;
+    color: #000000;
+    letter-spacing: 2px;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.tuning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 60px;
+    max-width: 1400px;
+    width: 100%;
+}
+
+.tuning-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    background-color: #000;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.tuning-card:hover {
+    transform: scale(1.05);
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.85;
+    transition: opacity 0.3s;
+}
+
+.tuning-card:hover .card-img {
+    opacity: 1;
+}
+
+.engine-card .card-img {
+    background-image: url('../images/Двигатель.jpg');
+}
+
+.suspension-card .card-img {
+    background-image: url('../images/Подвеска.jpg');
+}
+
+.brakes-card .card-img {
+    background-image: url('../images/Тормаз.jpg');
+}
+
+.exhaust-card .card-img {
+    background-image: url('../images/Выхлоп.jpg');
+}
+
+.exterior-card .card-img {
+    background-image: url('../images/Экстерьер.jpg');
+}
+
+.interior-card .card-img {
+    background-image: url('../images/Интерьер.jpg');
+}
+
+.card-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Artemon', sans-serif;
+    font-size: 36px;
+    text-align: center;
+    width: 100%;
+    pointer-events: none;
+    background-color: transparent;
+    border: none;
+}
+
+.text-black {
+    color: #000000;
+}
+
+.text-red {
+    color: #6E2A29;
+}
+
+.text-white {
+    color: #ffffff;
+}
+
+.text-t {
+    color: #ECDBCD;
+}
+
+.text-d {
+    color: #E3E4DF;
+}
+
+.text-orange {
+    color: #BA7B3C;
+}
+
+.footer {
+    background-color: rgba(33, 24, 41, 0.7);
+    border-top: 3px solid #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-socials img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s;
+}
+
+.footer-socials img:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+    .tuning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-banner h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        background-color: #0c103f;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .header-left {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .logo-circle {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 0;
+    }
+
+    .breadcrumbs {
+        font-size: 14px;
+        text-align: right;
+    }
+
+    .header-banner {
+        width: 100%;
+        background-color: #ffffff;
+        height: 80px;
+        box-shadow: none;
+    }
+
+    .header-banner h1 {
+        font-size: 32px;
+        color: #000000;
+    }
+
+    .tuning-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .tuning-card {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .card-img {
+        width: 25%;
+    }
+
+    .tuning-grid .tuning-card:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .engine-card .card-img {
+        background-image: url('../images/Двигатель\ м.jpg');
+    }
+
+    .suspension-card .card-img {
+        background-image: url('../images/Подвеска\ м.jpg');
+    }
+
+    .brakes-card .card-img {
+        background-image: url('../images/Тормаза\ м.jpg');
+    }
+
+    .exhaust-card .card-img {
+        background-image: url('../images/Выхлоп\ м.jpg');
+    }
+
+    .exterior-card .card-img {
+        background-image: url('../images/Обвес\ м.jpg');
+    }
+
+    .interior-card .card-img {
+        background-image: url('../images/Интерьер\ м.jpg');
+    }
+
+    .card-text {
+        position: static;
+        transform: none;
+        width: 75%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 32px;
+        font-family: 'Artemon', sans-serif;
+    }
+
+    .text-black {
+        background-color: #8C9CB3;
+        color: #000000;
+    }
+
+    .text-red {
+        background-color: #3A9FBF;
+        color: #000000;
+    }
+
+    .text-white {
+        background-color: #A2A7A9;
+        color: #000000;
+    }
+
+    .text-t {
+        background-color: #0D6EFD;
+        color: #000000;
+    }
+
+    .text-d {
+        background-color: #812429;
+        color: #000000;
+    }
+
+    .text-orange {
+        background-color: #B48D86;
+        color: #000000;
+    }
+
+    .footer {
+        padding: 15px 20px;
+        font-size: 13px;
+        background-color: #070924;
+    }
+
+    .footer-socials img {
+        width: 35px;
+        height: 35px;
+    }
+}

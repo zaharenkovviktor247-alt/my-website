@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNING-MASTER | Авторизация</title>
+    <link rel="stylesheet" href="{% static 'CSS/authorization.css' %}">
+</head>
+
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Авторизация</h2>
+            </div>
+
+            <form class="auth-form" id="auth-form" action="index.html" method="POST">
+                {% csrf_token %}
+                <div class="input-group">
+                    <label for="auth-login">Логин</label>
+                    <input type="text" id="auth-login" required autocomplete="off">
+                    <span class="error-msg" id="err-auth-login"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="auth-password">Пароль</label>
+                    <input type="password" id="auth-password" required autocomplete="off">
+                    <span class="error-msg" id="err-auth-password"></span>
+                </div>
+
+                <p class="toggle-auth">Еще нет аккаунта? <a href="registration.html">Зарегистрироваться</a></p>
+
+                <div class="auth-buttons">
+                    <a href="index.html" class="btn btn-back">Назад</a>
+                    <button type="submit" class="btn btn-submit">Отправить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="{% static 'JS/script.js' %}"></script>
+</body>
+
+</html>

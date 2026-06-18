@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Руководство по тюнингу">
+	<meta name="keywords" content="Автомобили, Автоспорт, Тюнинг">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="Захаренков Виктор">
+	<title>TUNING-MASTER | Главная</title>
+
+	<link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+</head>
+
+<body id="Bek1">
+	<header class="Verx">
+		<div class="logo"><img src="{% static 'images/logo.png' %}" alt="Фотография логотипа"></div>
+		<a href="galary.html">
+			<div class="byrger">
+				<img src="{% static 'images/Byrger.png' %}" alt="Список автомобилей">
+			</div>
+		</a>
+	</header>
+
+	<section class="Osnovnoe">
+		<div class="Podlogka">
+			<p class="text">
+				Тюнинг, который вдохнет новую жизнь в ваш автомобиль<br><br>
+				Профессиональные гайды по увеличению<br>
+				мощности, стайлингу и доработке<br>
+				электрики. Инструкции, с которыми<br>
+				справится каждый.</p>
+		</div>
+	</section>
+
+	<footer class="Bek2">
+		<p class="text1">
+			Работа выполнена<br>
+			Захаренковым Виктором<br>
+			Андреевичем
+		</p>
+		<div>
+			<a href="https://vk.com/id837703696"><img class="Soc" src="{% static 'images/WK.png' %}" alt="WK"></a>
+			<a href="http://t.me/Vik_Tor46"><img class="Soc" src="{% static 'images/TG.png' %}" alt="TG"></a>
+		</div>
+	</footer>
+
+	<script src="{% static 'JS/script.js' %}"></script>
+</body>
+
+</html>
